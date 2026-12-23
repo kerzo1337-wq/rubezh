@@ -1,0 +1,7 @@
+node_modules/
+dist/
+MAPS/
+scripts/
+DOCUMENTATION/
+.aistudio/
+*.jpg
