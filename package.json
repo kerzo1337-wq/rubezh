@@ -3,13 +3,12 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "RUBEZH Stage 01 — Visual Foundation and Promzona Industrial District 3D Environment",
+  "description": "RUBEZH — Crisp low-poly 60/90/120 FPS tactical shooter",
   "scripts": {
     "dev": "node server.js",
     "start": "NODE_ENV=production node server.js",
     "build": "vite build",
-    "lint": "tsc --noEmit",
-    "export:map": "tsx scripts/exportPromzonaGlb.ts"
+    "lint": "tsc --noEmit"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.5",

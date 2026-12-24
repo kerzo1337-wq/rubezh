@@ -16,11 +16,8 @@
     "noUnusedParameters": false,
     "noFallthroughCasesInSwitch": true,
     "paths": {
-      "@core/*": ["./CORE/*"],
-      "@env/*": ["./ENVIRONMENTS/*"],
-      "@assets/*": ["./ASSETS/*"],
-      "@ui/*": ["./UI/*"]
+      "@/*": ["./src/*"]
     }
   },
-  "include": ["CORE", "ENVIRONMENTS", "ASSETS", "UI", "CHARACTERS", "EQUIPMENT"]
+  "include": ["src"]
 }

@@ -7,14 +7,8 @@ export default defineConfig({
   plugins: [react(), tailwindcss()],
   resolve: {
     alias: {
-      '@core': path.resolve(__dirname, 'CORE'),
-      '@env': path.resolve(__dirname, 'ENVIRONMENTS'),
-      '@assets': path.resolve(__dirname, 'ASSETS'),
-      '@ui': path.resolve(__dirname, 'UI'),
+      '@': path.resolve(__dirname, 'src'),
     },
-  },
-  optimizeDeps: {
-    entries: ['index.html', 'UI/main.tsx'],
   },
   server: {
     host: '0.0.0.0',
@@ -22,13 +16,11 @@ export default defineConfig({
     allowedHosts: true,
     hmr: false,
     ws: false,
-    watch: {
-      ignored: ['**/*.jpg', '**/dist/**', '**/MAPS/**', '**/scripts/**', '**/DOCUMENTATION/**', '**/.aistudio/**'],
-    },
   },
   build: {
     outDir: 'dist',
     emptyOutDir: true,
-    chunkSizeWarningLimit: 1400,
+    target: 'es2022',
+    minify: 'esbuild',
   },
 });
